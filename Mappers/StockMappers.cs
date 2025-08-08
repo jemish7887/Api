@@ -29,6 +29,7 @@ namespace api.Mappers
             CompanyName = stockDto.CompanyName,
             LastDiv = stockDto.LastDiv,
             Industry = stockDto.Industry,
+            MarketCap = stockDto.MarketCap
            
             // map other properties if needed
         };
